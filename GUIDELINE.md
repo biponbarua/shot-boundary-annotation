@@ -1,6 +1,6 @@
 # Shot Boundary Annotation Guideline
 
-My own guideline for marking where one shot ends and the next begins in a video. Written from general film-editing terms, not from any employer's documentation.
+A guideline for marking where one shot ends and the next begins in a video. Written from general film-editing terms, not from any employer's documentation.
 
 ## Key terms
 
