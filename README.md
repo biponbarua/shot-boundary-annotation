@@ -2,7 +2,7 @@
 
 A small project showing how I annotate shot boundaries (cuts and transitions) in video, plus a Python tool that checks annotation files for mistakes.
 
-Everything here is my own work. The guideline is written from general film-editing terms, and the example file uses a made-up sample clip to demonstrate the format. No client videos, data or guidelines are included.
+Everything here is original. The guideline is written from general film-editing terms, and the example file uses a made-up sample clip to demonstrate the format. No client videos, data or guidelines are included.
 
 ## What's inside
 
