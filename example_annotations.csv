@@ -1,0 +1,8 @@
+video_id,boundary_id,type,start_time,end_time,notes
+sample_clip_01,1,fade_in,0.000,1.200,opening fade from black
+sample_clip_01,2,cut,6.480,6.480,
+sample_clip_01,3,cut,11.040,11.040,camera flash at 10.6s is not a boundary
+sample_clip_01,4,dissolve,17.200,18.400,
+sample_clip_01,5,wipe,24.000,24.800,left-to-right wipe
+sample_clip_01,6,cut,29.360,29.360,
+sample_clip_01,7,fade_out,35.000,36.500,ends on black
